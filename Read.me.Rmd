@@ -1,0 +1,29 @@
+---
+title: "Read.me"
+output: html_document
+date: "2026-03-25"
+---
+# Mini Replication Package
+
+## Estrutura de pastas
+
+- `data/raw/`: dados brutos  
+- `data/processed/`: dados tratados  
+- `scripts/`: scripts de limpeza e análise  
+- `outputs/`: resultados (gráficos/tabelas)  
+
+## Como reproduzir
+
+1. Rodar o script de limpeza:
+```r
+source("Scripts/01_clean.R")
+```
+
+2.Rodar o script de análide:
+```{r}
+source("scripts/02_analysis.R")
+```
+
+Caminho para o gráfico:
+
+Outputs/Gráfico ex3.png 
